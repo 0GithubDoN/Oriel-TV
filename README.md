@@ -7,7 +7,7 @@ This repository has no source code. The launcher reads it directly:
 | Folder | What Oriel does with it |
 | --- | --- |
 | [`wallpapers/`](wallpapers) | Every image here appears in **Oriel options → Background**. Focus one to preview it live; select to use it. "Change automatically" rotates through them hourly or daily. |
-| [`icons/`](icons) | Custom tile art. Name a file after the app's package, e.g. `com.netflix.ninja.png`. Wide (16:9) images fill the tile; square ones sit on a flat colour card. |
+| [`icons/`](icons) | Icon themes: one folder per theme (`icons/flat/`, `icons/glass/`, …), files named after the app's package, e.g. `com.netflix.ninja.png`. Pick one in **Oriel options → Icon theme**, or icons + wallpaper together in **Oriel options → Theme**. See [icons/README.md](icons/README.md). |
 | [`fonts/`](fonts) | `.ttf` / `.otf` files show up in **Oriel options → Font** after "Get fonts from GitHub". |
 | [Releases](../../releases) | Each release carries the signed APK. TVs check every few hours and offer the update from Oriel options. |
 
